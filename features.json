@@ -3,7 +3,7 @@
     "latestAppVersion": "2.6.0",
     "downloadUrl": "https://github.com/m-faccin/Windows-Update-Explainer/releases/latest/download/Windows-Update-Explainer.exe",
     "changelog": "Merge pull request #31 from m-faccin/vibe/skip-defender-dotnet-kbs-cd2c80",
-    "updatedAt": "2026-12-11T09:38:17Z"
+    "updatedAt": "2026-12-13T07:54:59Z"
   },
   "versions": {
     "26H2": {
@@ -883,6 +883,38 @@
           "category": "security",
           "msSettingsUri": null,
           "sourceUrl": "https://support.microsoft.com/help/5143578",
+          "gradualRollout": false
+        }
+      ],
+      "knownIssues": []
+    },
+    "KB5143901": {
+      "build": "28000.3784",
+      "date": "2026-12",
+      "cards": [
+        {
+          "id": "kb5143901-security-update-for-cve-2026-0001",
+          "title": "Security update for critical vulnerability CVE-2026-0001",
+          "summary": "Addresses a critical remote code execution vulnerability in the Windows kernel. This out-of-band update is required for all supported versions of Windows 11 to prevent potential attacks.",
+          "category": "security",
+          "msSettingsUri": null,
+          "sourceUrl": "https://support.microsoft.com/help/5143901",
+          "gradualRollout": false
+        }
+      ],
+      "knownIssues": []
+    },
+    "KB5143899": {
+      "build": "26300.10253",
+      "date": "2026-12",
+      "cards": [
+        {
+          "id": "kb5143899-security-update-for-cve-2026-0001",
+          "title": "Security update for critical vulnerability CVE-2026-0001",
+          "summary": "Addresses a critical security vulnerability that could allow remote code execution. This out-of-band update is recommended for immediate installation to protect systems from potential exploits.",
+          "category": "security",
+          "msSettingsUri": null,
+          "sourceUrl": "https://support.microsoft.com/help/5143899",
           "gradualRollout": false
         }
       ],
